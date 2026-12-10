@@ -1,0 +1,12 @@
+notebook
+pandas
+requests
+python-dotenv
+truststore
+tqdm
+openai
+torch
+transformers
+datasets
+accelerate
+sentencepiece

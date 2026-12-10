@@ -1,0 +1,8 @@
+<View>
+  <Header value="Offre $id_offre ($rome)"/>
+  <Labels name="label" toName="text">
+    <Label value="technique" background="#4C9AFF"/>
+    <Label value="transversale" background="#FFAB00"/>
+  </Labels>
+  <Text name="text" value="$texte" granularity="word"/>
+</View>

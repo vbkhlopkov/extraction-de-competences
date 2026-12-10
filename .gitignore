@@ -1,0 +1,7 @@
+# Clés d'API
+*.env
+
+# Modèle entraîné et fichiers Jupyter
+camembert-competences/
+.ipynb_checkpoints/
+__pycache__/
